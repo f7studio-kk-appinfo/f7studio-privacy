@@ -230,12 +230,13 @@
   <header class="top">
     <p class="eyebrow">Support</p>
     <h1>サポート</h1>
-    <p class="meta">F7Studio, K.K. ／ 最終更新日：2026年7月26日</p>
+    <p class="meta">F7Studio, K.K. ／ 最終更新日：2027年1月1日</p>
     <div class="apps-row">
       <a href="#footchord" class="app-chip">FootChord</a>
       <a href="#gesturewave" class="app-chip">GestureWave</a>
       <a href="#airfxdj" class="app-chip">AirFX DJ</a>
       <a href="#loopmusicplayer" class="app-chip">LoopMusicPlayer</a>
+      <a href="#footsampler" class="app-chip">FootSampler</a>
     </div>
     <nav class="site-nav">
       <a href="./">プライバシーポリシー</a>
@@ -247,7 +248,7 @@
   <section>
     <h2>このページについて</h2>
     <p>
-      F7Studio, K.K.が提供するiOSアプリケーション「FootChord」「GestureWave」「AirFX DJ」「LoopMusicPlayer」に関するサポート情報をまとめています。よくある質問はアプリごとに分けて掲載しています。基本的な使い方は<a href="guide.html">使い方ガイド</a>をご覧ください。解決しない場合は、ページ下部の連絡先までお問い合わせください。
+      F7Studio, K.K.が提供するiOSアプリケーション「FootChord」「GestureWave」「AirFX DJ」「LoopMusicPlayer」「FootSampler」に関するサポート情報をまとめています。よくある質問はアプリごとに分けて掲載しています。基本的な使い方は<a href="guide.html">使い方ガイド</a>をご覧ください。解決しない場合は、ページ下部の連絡先までお問い合わせください。
     </p>
 
     <div class="toc">
@@ -257,6 +258,7 @@
         <li><a href="#gesturewave">GestureWave</a></li>
         <li><a href="#airfxdj">AirFX DJ</a></li>
         <li><a href="#loopmusicplayer">LoopMusicPlayer</a></li>
+        <li><a href="#footsampler">FootSampler</a></li>
         <li><a href="#contact">お問い合わせ</a></li>
       </ol>
     </div>
@@ -268,11 +270,11 @@
 
     <div class="faq-item">
       <p class="faq-q"><span class="q-mark">Q.</span>MIDIフットペダルを接続してもアプリが反応しません。</p>
-      <p class="faq-a">Bluetoothフットペダルの場合、まず端末の設定アプリからペダルとのBluetoothペアリングが完了しているかご確認ください。ペアリング済みでも反応しない場合は、アプリを完全に終了してから再起動し、再度接続をお試しください。バックグラウンドで長時間使用した後に反応が悪くなる場合は、一度アプリを終了して単体で起動し直すことで改善することがあります。</p>
+      <p class="faq-a">Bluetoothのペダルは、FootChordの設定タブの「Bluetooth MIDI機器を検出」から接続してください（端末の設定アプリでの操作は不要です）。一覧に表示されないときは、ペダルの電源が入っているか、他の端末とつながっていないかをご確認ください。接続できても反応しない場合は、「ペダル割り当て」で操作が割り当てられているかをご確認ください。</p>
     </div>
     <div class="faq-item">
       <p class="faq-q"><span class="q-mark">Q.</span>アプリをバックグラウンドにするとMIDIペダルが反応しなくなります。</p>
-      <p class="faq-a">ライブ演奏中に他アプリ（KORG Module等）を操作するためFootChordをバックグラウンドに回した際、まれにBluetooth接続が不安定になることがあります。この場合は一度FootChordを完全に終了し、単体で起動し直してから接続をやり直してください。安定した演奏のためには、演奏中はFootChordをバックグラウンドに回さず、フォアグラウンドのまま他アプリへの音声送出（MIDI経由）のみ行う運用を推奨します。</p>
+      <p class="faq-a">設定タブの「バックグラウンドでも鳴らす」がONになっているかご確認ください。改善しない場合は、FootChordを一度完全に終了してから起動し直してください。</p>
     </div>
     <div class="faq-item">
       <p class="faq-q"><span class="q-mark">Q.</span>Excel・MusicXMLファイルの読み込みに失敗します。</p>
@@ -379,6 +381,39 @@
     <div class="faq-item">
       <p class="faq-q"><span class="q-mark">Q.</span>購入したのに広告が消えません。</p>
       <p class="faq-a">設定画面の「購入を復元」をタップしてください。購入時と同じApple IDでサインインしていることをご確認の上、改善しない場合はお問い合わせください。</p>
+    </div>
+  </div>
+
+  <div class="app-block" id="footsampler">
+    <h3 class="app-title">FootSampler <span class="tag">FOOT PEDAL SAMPLER APP</span></h3>
+    <p class="desc">フットペダルで効果音や音源を鳴らすサンプラーアプリ</p>
+    <div class="faq-item">
+      <p class="faq-q"><span class="q-mark">Q.</span>ペダルを踏んでも音が鳴りません。</p>
+      <p class="faq-a">まず、ペダルが接続されているか（画面上部に機器名が表示されているか）をご確認ください。次に、パッドの設定画面の「ペダルアサイン」で、ペダルがそのパッドに割り当てられているかをご確認ください。画面のパッドを押しても鳴らない場合は、端末の音量と、パッドに音源が入っているかをご確認ください。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q"><span class="q-mark">Q.</span>ペダルが一覧に表示されません。</p>
+      <p class="faq-a">ペダルの電源が入っているか、他の端末とつながっていないかをご確認ください。また、設定アプリでFootSamplerのBluetoothが許可されているかもご確認ください。接続はアプリ内の「ペダル接続」から行います。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q"><span class="q-mark">Q.</span>他のアプリを使っていると、同時に音が鳴ってしまいます。</p>
+      <p class="faq-a">同じペダルを使うアプリを併用している場合は、「ペダル接続」画面の「バックグラウンドでも鳴らす」をOFFにしてください。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q"><span class="q-mark">Q.</span>どんな音声ファイルを使えますか。</p>
+      <p class="faq-a">WAVなど、iOSで再生できる形式の音声ファイルを取り込めます。1つの音源で使えるのは、先頭から30秒までです。著作権保護された楽曲は取り込めません。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q"><span class="q-mark">Q.</span>パソコンから音源を取り込むには。</p>
+      <p class="faq-a">ケーブルで接続し、Finder（Mac）またはiTunes／Appleデバイス（Windows）のファイル共有で、FootSamplerのフォルダに音声ファイルを入れてください。アプリを開くと自動で取り込まれます。Googleドライブなどのファイルは、「音源」画面の「取り込む」から選べます。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q"><span class="q-mark">Q.</span>無料でどれくらいの期間、全機能を使えますか。</p>
+      <p class="faq-a">初回起動から14日間、すべての機能を無料でお試しいただけます。その後は、買い切り型の購入が必要です。音源と設定はそのまま残ります。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q"><span class="q-mark">Q.</span>購入したのに反映されません。</p>
+      <p class="faq-a">購入画面の「購入を復元」をタップしてください。購入時と同じApple IDでサインインしていることをご確認の上、改善しない場合はお問い合わせください。</p>
     </div>
   </div>
 
